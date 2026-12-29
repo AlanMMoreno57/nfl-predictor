@@ -1,7 +1,7 @@
 {
   "test_season": 2026,
   "n_train_games": 2668,
-  "n_test_games": 224,
+  "n_test_games": 240,
   "feature_columns": [
     "diff_epa_off_roll5",
     "diff_epa_def_roll5",
@@ -12,18 +12,18 @@
     "spread_line"
   ],
   "logistic_regression": {
-    "accuracy": 0.6651785714285714,
-    "log_loss": 0.6118613323508402,
-    "brier": 0.21187971042465698
+    "accuracy": 0.6791666666666667,
+    "log_loss": 0.6050678249627935,
+    "brier": 0.20855967561063726
   },
   "xgboost": {
-    "accuracy": 0.6696428571428571,
-    "log_loss": 0.6176992654800415,
-    "brier": 0.2125169038772583
+    "accuracy": 0.6833333333333333,
+    "log_loss": 0.6117681860923767,
+    "brier": 0.20998705923557281
   },
   "ridge_margin": {
-    "mae": 9.34566615182734,
-    "rmse": 11.89004643313839
+    "mae": 9.240524862033062,
+    "rmse": 11.84854500152079
   },
-  "vegas_benchmark_mae": 9.34375
+  "vegas_benchmark_mae": 9.23125
 }
